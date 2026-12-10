@@ -1,0 +1,15 @@
+PRAGMA foreign_keys = ON;
+CREATE TABLE dataset_versions(version TEXT PRIMARY KEY, created_at TEXT NOT NULL, source_commit TEXT NOT NULL, source_sha256 TEXT NOT NULL, license TEXT NOT NULL);
+CREATE TABLE periods(id TEXT PRIMARY KEY,name TEXT NOT NULL,display_dates TEXT,note TEXT);
+CREATE TABLE sources(id TEXT PRIMARY KEY,title TEXT NOT NULL,author TEXT,year TEXT,url TEXT,status TEXT NOT NULL);
+CREATE TABLE offices(id TEXT PRIMARY KEY,name TEXT NOT NULL,pinyin TEXT,period_id TEXT NOT NULL REFERENCES periods(id),entity_type TEXT NOT NULL,valid_from INTEGER,valid_to INTEGER,rank_text TEXT,affiliation_text TEXT,review_status TEXT NOT NULL,quality_note TEXT,raw_json TEXT NOT NULL,CHECK(valid_to IS NULL OR valid_from IS NULL OR valid_to>=valid_from));
+CREATE TABLE aliases(id INTEGER PRIMARY KEY,office_id TEXT NOT NULL REFERENCES offices(id),name TEXT NOT NULL,source_id TEXT REFERENCES sources(id));
+CREATE TABLE translations(id INTEGER PRIMARY KEY,office_id TEXT NOT NULL REFERENCES offices(id),label TEXT NOT NULL,source_id TEXT REFERENCES sources(id),locator TEXT,status TEXT NOT NULL);
+CREATE TABLE evidence(id INTEGER PRIMARY KEY,office_id TEXT NOT NULL REFERENCES offices(id),claim_field TEXT NOT NULL,source_id TEXT NOT NULL REFERENCES sources(id),locator TEXT,status TEXT NOT NULL,note TEXT);
+CREATE TABLE research_notes(office_id TEXT PRIMARY KEY REFERENCES offices(id),summary TEXT NOT NULL,caveat TEXT NOT NULL);
+CREATE TABLE relations(id INTEGER PRIMARY KEY,from_office_id TEXT NOT NULL REFERENCES offices(id),to_office_id TEXT NOT NULL REFERENCES offices(id),relation_type TEXT NOT NULL,valid_from INTEGER,valid_to INTEGER,source_id TEXT NOT NULL REFERENCES sources(id),locator TEXT,status TEXT NOT NULL);
+CREATE INDEX offices_period ON offices(period_id);
+CREATE INDEX offices_name ON offices(name);
+CREATE INDEX aliases_name ON aliases(name);
+CREATE INDEX translations_office ON translations(office_id);
+CREATE INDEX evidence_office ON evidence(office_id);

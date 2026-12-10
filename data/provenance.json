@@ -1,0 +1,31 @@
+{
+  "cbdb": {
+    "repository": "cbdb-project/code-office",
+    "commit": "8f8f0b02d1050e721a077953fff90571ce29eeb8",
+    "date": "2024-08-13",
+    "files": [
+      {
+        "path": "OFFICE_CODES.txt",
+        "blob": "79c2357935410fbc38658f6ae5baad4055d3df80"
+      },
+      {
+        "path": "DYNASTIES.txt",
+        "blob": "dd05183e739db1beba5dac89e5f8e90954d5a08d"
+      }
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "license_basis": "https://cbdb.hsites.harvard.edu/cbdb-data-licensing-terms",
+    "license_checked": "2026-12-09"
+  },
+  "opencc": {
+    "repository": "BYVoid/OpenCC",
+    "path": "data/dictionary/TSCharacters.txt",
+    "blob": "cbe56a8327ced95c7d91eacb011090301bd158fc",
+    "license": "Apache-2.0"
+  },
+  "editorial": {
+    "version": "0.1.0",
+    "date": "2026-12-09",
+    "scope": "47 research drafts; 9 translation checks; no fully adjudicated office entries"
+  }
+}

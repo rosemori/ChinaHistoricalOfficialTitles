@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="中国历代官职、官制与英译研究工作库：按时代检索官名、异名、拼音、译名与来源。">
+  <title>官制图谱 · 中国历代职官数据库</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="engine.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<aside class="rail">
+  <a class="brand" href="#search" data-view="search"><span class="seal">官</span><span>官制图谱<small>CHINESE OFFICIALDOM ATLAS</small></span></a>
+  <div class="rail-caption">研究工作台</div>
+  <nav aria-label="主导航">
+    <button data-view="search" class="nav-item active"><span aria-hidden="true">⌕</span>职官检索</button>
+    <button data-view="periods" class="nav-item"><span aria-hidden="true">▥</span>历代官制</button>
+    <button data-view="sources" class="nav-item"><span aria-hidden="true">▤</span>译名与文献</button>
+    <button data-view="method" class="nav-item"><span aria-hidden="true">◇</span>数据与方法</button>
+  </nav>
+  <div class="rail-divider"></div>
+  <button id="saved-nav" class="nav-item"><span aria-hidden="true">☆</span>我的书签 <span id="saved-count" class="rail-number">0</span></button>
+  <div class="rail-bottom"><span class="version">研究版 0.1</span><p>官名有沿革<br>制度有语境</p><small>先秦至清 · 持续编纂</small></div>
+</aside>
+<div class="workspace">
+  <header class="topbar"><span>中国历代职官数据库</span><div><span class="muted">数据更新</span> 2026.12.09 <button id="compare-top" class="plain">对照台 <span id="compare-count">0</span></button></div></header>
+  <main id="main">
+    <section id="search-view" class="view">
+      <div class="intro"><div><div class="eyebrow">官职 · 机构 · 译名 · 文献</div><h1>循官名，见制度。</h1><p>在时代与文本中理解中国古代职官。检索名称，辨析异同，追溯出处。</p></div><div class="intro-mark" aria-hidden="true">職<br>官</div></div>
+      <div class="stats" id="stats"></div>
+      <form id="search-form" class="search-box" role="search"><span class="search-icon" aria-hidden="true">⌕</span><input id="query" type="search" placeholder="输入官名、异名、拼音或英文译名，例如：刺史 / cishi / Grand Secretary" aria-label="检索官名、异名、拼音或英文译名" autocomplete="off"><button class="primary" type="submit">检索</button></form>
+      <div class="suggestions"><span>试试检索</span><button data-query="刺史">刺史的时代差异</button><button data-query="大学士">大学士与译名</button><button data-query="尚书省">尚书省</button><button data-query="女官">女官</button><span class="search-hint">支持繁简字与无声调拼音</span></div>
+      <div class="search-layout">
+        <aside class="filters" aria-label="筛选条件"><div class="filter-heading"><h2>限定范围</h2><button id="reset" class="text-button">重置</button></div>
+          <label for="period-filter">时代 / 政权</label><select id="period-filter"></select>
+          <label for="scope-filter">资料层级</label><select id="scope-filter"><option value="all">全部记录</option><option value="index">CBDB 原始索引</option><option value="research">释义与研究入口</option><option value="saved">我的书签</option></select>
+          <label for="kind-filter">条目性质</label><select id="kind-filter"><option value="">全部性质</option><option>官职</option><option>机构</option><option>称谓待辨</option><option>未分类</option></select>
+          <label for="translation-filter">译名状态</label><select id="translation-filter"><option value="">全部状态</option><option value="available">有英文译名</option><option value="missing">缺英文译名 / 暂用拼音</option><option value="hucker">注明 Hucker 转引 / 引用</option><option value="checked">本项目已核译名</option></select>
+          <label for="field-filter">检索字段</label><select id="field-filter"><option value="all">名称、译名与原注</option><option value="name">官名与异名</option><option value="english">英文译名</option><option value="pinyin">拼音</option><option value="id">记录编号</option></select>
+          <label class="check"><input id="exact-filter" type="checkbox">精确匹配名称或译名</label>
+          <div class="filter-note"><strong>阅读提示</strong><p>同名不一定同职。索引记录尚未完成逐条考证；朝代年代不代表官职存续时间。</p></div>
+        </aside>
+        <div class="results-area"><div class="results-heading"><div><h2 id="result-title">全部记录</h2><p id="result-count" role="status" aria-live="polite">正在准备索引…</p></div><div class="result-actions"><button id="export-csv" class="secondary">导出 CSV</button><button id="export-json" class="secondary">JSON</button></div></div><div id="filter-chips" class="chips"></div>
+          <div class="table-wrap"><table class="results-table"><thead><tr><th>官名 / 拼音</th><th>时代</th><th>英文译名</th><th>资料层级</th><th><span class="sr-only">操作</span></th></tr></thead><tbody id="results"></tbody></table></div>
+          <div id="empty" hidden class="empty"><h3>没有找到符合条件的记录</h3><p>试试常见异名，或清除时代与译名筛选。未检出不代表该官职不存在。</p><button class="secondary" data-action="reset">清除筛选</button></div><div id="pagination" class="pagination"></div>
+          <div class="result-footnote">同名异职、异名及历史数据重复均保留。统计单位为记录，不是历代独立官职的总数。</div>
+        </div>
+      </div>
+    </section>
+    <section id="periods-view" class="view" hidden><div class="page-heading"><div class="eyebrow">制度与时间</div><h1>历代官制</h1><p>选择一个时期，从制度问题进入检索。时间范围用于浏览，不能代替具体官职的考定年代。</p></div><div class="notice">本版已建立全时段研究框架，批量索引集中于唐至清。下面同时显示索引量与释义草稿量；空白是待补的研究范围。</div><div id="period-grid" class="period-grid"></div></section>
+    <section id="sources-view" class="view" hidden><div class="page-heading"><div class="eyebrow">译名不是一对一替换</div><h1>译名与文献</h1><p>保留原译、使用语境和核验状态；把学术参考与实际引证分开。</p></div><div class="translation-example"><div><span class="badge green">已核对的译名案例</span><h2>同为“大学士”，译名因机构而异</h2><p>《明代职官中英辞典》第三版：内阁条目 857；春坊条目 41、49。</p></div><div class="translation-pair"><button data-open="research-ming-grandsecretary"><span>内阁 · 大学士</span><strong>Grand Secretary</strong></button><button data-open="research-ming-academician"><span>春坊 · 大学士</span><strong>Grand Academician</strong></button></div></div><div class="source-heading"><h2>参考文献与数据来源</h2><p>“书目已核”仅表示出版信息已确认；不表示已读全文或已据该书完成条目考证。</p></div><div id="source-grid" class="source-grid"></div></section>
+    <section id="method-view" class="view" hidden><div class="page-heading"><div class="eyebrow">可追溯 · 可修订 · 可导出</div><h1>数据与方法</h1><p>这是一份可继续编纂的研究工作库。大规模名称索引与经过考证的制度知识，分别标注。</p></div><div id="method-content"></div></section>
+    <footer>官制图谱 <span>CHINESE OFFICIALDOM ATLAS</span><a href="#method" data-view="method">来源、版本与使用说明</a></footer>
+  </main>
+</div>
+<div id="compare-tray" class="compare-tray" hidden><span id="tray-text"></span><button class="primary" id="compare-open">打开对照台</button><button class="plain" id="compare-clear">清空</button></div>
+<dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-toolbar"><span>条目详情</span><button class="close" data-close="detail-dialog" aria-label="关闭条目详情">×</button></div><div id="detail-content"></div></dialog>
+<dialog id="compare-dialog" class="wide-dialog" aria-labelledby="comparison-title"><div class="dialog-toolbar"><h2 id="comparison-title">跨时代对照</h2><button class="close" data-close="compare-dialog" aria-label="关闭对照台">×</button></div><div id="compare-content"></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<noscript><p>此检索界面需要 JavaScript。可直接下载 <a href="guanzhi.sqlite.gz">SQLite 数据库（gzip 压缩）</a>。</p></noscript>
+</body>
+</html>

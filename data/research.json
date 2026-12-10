@@ -1,0 +1,1212 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-09",
+  "periods": [
+    {
+      "id": "shang",
+      "name": "商",
+      "dates": "约前1600—前1046",
+      "theme": "甲骨中的职事与身份",
+      "note": "以甲骨文、金文的具体辞例为起点；不把晚出的官制体系倒推至商代。"
+    },
+    {
+      "id": "zhou",
+      "name": "西周与春秋战国",
+      "dates": "前1046—前221",
+      "theme": "金文、诸国与传世典籍",
+      "note": "分别处理西周金文、春秋战国诸国制度和《周礼》的制度表述。"
+    },
+    {
+      "id": "qin",
+      "name": "秦",
+      "dates": "前221—前207",
+      "theme": "帝国中央与郡县",
+      "note": "传世职官表须与秦简、封泥及具体年代相互检验。"
+    },
+    {
+      "id": "han",
+      "name": "两汉",
+      "dates": "前202—220",
+      "theme": "禄秩、内外朝与郡国",
+      "note": "西汉、东汉以及改制前后分别建档；不将禄秩机械换算为后世品级。"
+    },
+    {
+      "id": "weijin",
+      "name": "魏晋南北朝",
+      "dates": "220—589",
+      "theme": "官品、散官与中枢",
+      "note": "各政权分别考察；官品、乡品、爵位和实际职掌分开记录。"
+    },
+    {
+      "id": "sui",
+      "name": "隋",
+      "dates": "581—618",
+      "theme": "开皇与大业改制",
+      "note": "同一机构的名称、员额和品级须标示改制阶段。"
+    },
+    {
+      "id": "tang",
+      "name": "唐",
+      "dates": "618—907",
+      "theme": "三省、使职与地方",
+      "note": "职事官、散阶、勋、爵及使职分别建模，武周更名另列异名时间。"
+    },
+    {
+      "id": "five",
+      "name": "五代十国",
+      "dates": "907—979",
+      "theme": "多政权并行",
+      "note": "五代与十国不是单一连续制度；保留政权与地域范围。"
+    },
+    {
+      "id": "song",
+      "name": "宋",
+      "dates": "960—1279",
+      "theme": "官、职、差遣",
+      "note": "元丰改制前后、北宋与南宋须区别；本官不能直接当作实际职掌。"
+    },
+    {
+      "id": "liao",
+      "name": "辽",
+      "dates": "916—1125",
+      "theme": "南北面官与多重治理",
+      "note": "区分北面、南面官系统，避免套用中原单一行政层级。"
+    },
+    {
+      "id": "jin",
+      "name": "金",
+      "dates": "1115—1234",
+      "theme": "勃极烈与尚书省",
+      "note": "早期勃极烈系统、天眷以后制度及后期变化分别处理。"
+    },
+    {
+      "id": "xia",
+      "name": "西夏",
+      "dates": "1038—1227",
+      "theme": "多语官号与制度",
+      "note": "汉文、西夏文的对应关系须逐条核实；本版尚未收录独立条目。"
+    },
+    {
+      "id": "yuan",
+      "name": "元",
+      "dates": "1271—1368",
+      "theme": "中书省与行省",
+      "note": "汉文、蒙古语音译及地域职掌并存；行省不是现代省政府的等值概念。"
+    },
+    {
+      "id": "ming",
+      "name": "明",
+      "dates": "1368—1644",
+      "theme": "内阁、六部与监察",
+      "note": "洪武制度变动、内阁职掌与地方督抚的差遣性质须分期。"
+    },
+    {
+      "id": "qing",
+      "name": "清",
+      "dates": "1636—1912",
+      "theme": "军机、部院与地方",
+      "note": "区分入关前后、满汉复设、兼衔和晚清新制。"
+    },
+    {
+      "id": "early",
+      "name": "早期综合·待分期",
+      "dates": "原始年代编码待校",
+      "theme": "保留原始数据问题",
+      "note": "CBDB 这批 c_dy=1 的官名含跨期内容，与同库“漢前”标签不能直接等同。暂不分配至具体朝代。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cbdb",
+      "title": "CBDB 官职编码表：2024-08-13 快照",
+      "author": "China Biographical Database Project",
+      "year": "2024",
+      "kind": "开放数据",
+      "status": "已导入；原书未逐条核对",
+      "url": "https://github.com/cbdb-project/code-office/tree/8f8f0b02d1050e721a077953fff90571ce29eeb8",
+      "note": "OFFICE_CODES.txt、DYNASTIES.txt。保留原始 ID、源代码、页码及异名。英文占位符不计为译名；不把原始分类直接认定为隶属关系。"
+    },
+    {
+      "id": "hucker",
+      "title": "A Dictionary of Official Titles in Imperial China",
+      "author": "Charles O. Hucker",
+      "year": "1985",
+      "kind": "英译工具书",
+      "status": "导论局部核对；批量英译多为 CBDB 转引",
+      "url": "https://www.scribd.com/document/104668790/Hucker-Charles-A-Dictionary-of-Officials-Titles-in-Imperial-China",
+      "alternate": "https://chineseculture.shanxipingding.org/Hucker%20Official%20Titles%20OCR%20Searchable_All%20Pages.pdf",
+      "note": "Stanford University Press。原书涵盖周至清。推荐译名须结合具体时代、机构和语境；未核得的条目号不补写。"
+    },
+    {
+      "id": "mingdict",
+      "title": "明代職官中英辭典（第三版）",
+      "author": "Ying Zhang、Susan Xue、Zhaohui Xue、Li Ni",
+      "year": "2020",
+      "kind": "英译工具书",
+      "status": "已核对凡例及大学士相关条目",
+      "url": "https://escholarship.org/uc/item/2bz3v185",
+      "pdf": "https://escholarship.org/content/qt2bz3v185/qt2bz3v185_noSplash_4cadef8a15c059939f899a40265b7e4c.pdf",
+      "note": "第三版，2020-04-30。将机构归属纳入释名；部分译法承用 Hucker，另有学者协作译法。本版仅使用少量已核条目，不整书复制。"
+    },
+    {
+      "id": "hanshu",
+      "title": "《汉书》卷十九上·百官公卿表上",
+      "author": "班固等",
+      "year": "古籍",
+      "kind": "传世史料",
+      "status": "已检视网页文本；点校本页码待补",
+      "url": "https://zh.wikisource.org/wiki/漢書/卷019",
+      "note": "正式引用应补所用点校本、页码与校勘记录。传世记载与秦汉简牍须分列。"
+    },
+    {
+      "id": "jinshu",
+      "title": "《晋书》卷二十四·职官志",
+      "author": "房玄龄等",
+      "year": "古籍",
+      "kind": "传世史料",
+      "status": "已定位；条目逐段复核待完成",
+      "url": "https://zh.wikisource.org/zh-hans/晉書/卷024",
+      "note": "以各政权、各阶段为单位复核，勿将魏晋南北朝合成单一官制。"
+    },
+    {
+      "id": "suishu",
+      "title": "《隋书》卷二十八·百官志下",
+      "author": "魏徵等",
+      "year": "古籍",
+      "kind": "传世史料",
+      "status": "已检视高祖与炀帝改制段",
+      "url": "https://zh.wikisource.org/zh-hans/隋書/卷28",
+      "note": "开皇、大业官制应分别记录，品级、员额不跨期沿用。"
+    },
+    {
+      "id": "tangshu",
+      "title": "《新唐书》卷四十六·百官志一",
+      "author": "欧阳修、宋祁等",
+      "year": "古籍",
+      "kind": "传世史料",
+      "status": "已定位；条目逐段复核待完成",
+      "url": "https://zh.wikisource.org/zh-hans/新唐書/卷046",
+      "note": "应继续对读《唐六典》《通典》《旧唐书》及出土文献。"
+    },
+    {
+      "id": "chen",
+      "title": "《殷虚卜辞综述》",
+      "author": "陈梦家",
+      "year": "1956；中华书局1988年版",
+      "kind": "中文研究",
+      "status": "书目已核；尚未逐条提取",
+      "url": "https://ge.nii.ac.jp/ncid/BA71742695",
+      "note": "商代官制、身份与卜辞语境的基础参考。须补甲骨著录号、分期和不同释读，不仅摘取官名。"
+    },
+    {
+      "id": "zhangliu",
+      "title": "《西周金文官制研究》",
+      "author": "张亚初、刘雨",
+      "year": "1986",
+      "kind": "中文研究",
+      "status": "书目已核；尚未逐条提取",
+      "url": "https://books.google.com/books?id=xRgvAAAAYAAJ",
+      "note": "中华书局。拟用于西周金文职官、分期与《周礼》制度表述的对读。"
+    },
+    {
+      "id": "yan",
+      "title": "《品位与职位：秦汉魏晋南北朝官阶制度研究》",
+      "author": "阎步克",
+      "year": "2002",
+      "kind": "中文研究",
+      "status": "书目已核；尚未逐条提取",
+      "url": "https://zggds.pku.edu.cn/cyjj/28zggdsyjzx57594.htm",
+      "note": "中华书局。研究设计中将官阶、爵位和职位分表；具体论点待补页码后再进入论证。"
+    },
+    {
+      "id": "zhu",
+      "title": "《两汉魏晋南北朝宰相制度研究》",
+      "author": "祝总斌",
+      "year": "1990；1998年再版",
+      "kind": "中文研究",
+      "status": "书目已核；尚未逐条提取",
+      "url": "https://history.pku.edu.cn/jszy/zzb/index.htm",
+      "note": "中国社会科学出版社。中枢权力与实际决策职能的专门研究。"
+    },
+    {
+      "id": "yeng",
+      "title": "《中国地方行政制度史（甲）秦汉地方行政制度》",
+      "author": "严耕望",
+      "year": "1961；2006年景印五版",
+      "kind": "中文研究",
+      "status": "出版信息已核；尚未逐条提取",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/Book/343",
+      "note": "中央研究院历史语言研究所专刊之四十五 A。重点扩充郡、国、县、乡各级与属吏。"
+    },
+    {
+      "id": "wang",
+      "title": "《中国古代官制》",
+      "author": "王天有",
+      "year": "1997",
+      "kind": "中文研究",
+      "status": "书目线索；具体版本待复核",
+      "url": "https://ci.nii.ac.jp/ncid/BA38229722",
+      "note": "用于全时段宏观框架；不能代替断代研究、原始史料及逐条考证。"
+    }
+  ],
+  "notes": [
+    {
+      "id": "research-shang-xiaochen",
+      "period": "shang",
+      "name": "小臣",
+      "pinyin": "xiao chen",
+      "type": "称谓待辨",
+      "summary": "研究入口：将具体辞例中的职事、称谓与人物身份分开记录。",
+      "warning": "本版未录入可支撑职掌归纳的甲骨逐条证据；不能理解为固定的低级文官。",
+      "refs": [
+        "chen"
+      ],
+      "english": "xiaochen",
+      "translationNote": "保留拼音；尚无本项目核定的功能译名。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-shang-shi",
+      "period": "shang",
+      "name": "史",
+      "pinyin": "shi",
+      "type": "称谓待辨",
+      "summary": "研究入口：考察“史”在具体卜辞中的词性、职事与人物关系。",
+      "warning": "不能未经论证统一译为 historian；本条仅为待研究入口。",
+      "refs": [
+        "chen"
+      ],
+      "english": "shi",
+      "translationNote": "保留拼音，释职待核。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-shang-ya",
+      "period": "shang",
+      "name": "亚",
+      "pinyin": "ya",
+      "type": "称谓待辨",
+      "summary": "研究入口：区分“亚”作为身份、职事及铭文构形的不同问题。",
+      "warning": "各项解释须绑定具体甲骨或金文，不能用一个后世官名覆盖。",
+      "refs": [
+        "chen"
+      ],
+      "english": "ya",
+      "translationNote": "保留拼音，性质与译名均待考。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-zhou-situ",
+      "period": "zhou",
+      "name": "司徒",
+      "pinyin": "si tu",
+      "type": "官职",
+      "summary": "研究入口：依西周金文逐器记录授命、职事及相关人物。",
+      "warning": "不直接把《周礼》的六官分职等同于全部西周实际制度；暂未补齐金文著录号。",
+      "refs": [
+        "zhangliu"
+      ],
+      "english": "si tu",
+      "translationNote": "暂用拼音；需结合金文语境选择译法。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-zhou-sima",
+      "period": "zhou",
+      "name": "司马",
+      "pinyin": "si ma",
+      "type": "官职",
+      "summary": "研究入口：依西周金文逐器记录授命、职事及相关人物。",
+      "warning": "不直接把《周礼》的六官分职等同于全部西周实际制度；暂未补齐金文著录号。",
+      "refs": [
+        "zhangliu"
+      ],
+      "english": "si ma",
+      "translationNote": "暂用拼音；需结合金文语境选择译法。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-zhou-sikong",
+      "period": "zhou",
+      "name": "司空",
+      "pinyin": "si kong",
+      "type": "官职",
+      "summary": "研究入口：依西周金文逐器记录授命、职事及相关人物。",
+      "warning": "不直接把《周礼》的六官分职等同于全部西周实际制度；暂未补齐金文著录号。",
+      "refs": [
+        "zhangliu"
+      ],
+      "english": "si kong",
+      "translationNote": "暂用拼音；需结合金文语境选择译法。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-zhou-zai",
+      "period": "zhou",
+      "name": "宰",
+      "pinyin": "zai",
+      "type": "官职",
+      "summary": "研究入口：依西周金文逐器记录授命、职事及相关人物。",
+      "warning": "不直接把《周礼》的六官分职等同于全部西周实际制度；暂未补齐金文著录号。",
+      "refs": [
+        "zhangliu"
+      ],
+      "english": "zai",
+      "translationNote": "暂用拼音；需结合金文语境选择译法。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-qin-chengxiang",
+      "period": "qin",
+      "name": "丞相",
+      "pinyin": "cheng xiang",
+      "type": "官职",
+      "summary": "《汉书》百官表将相国、丞相溯为秦官，记其辅佐皇帝处理政务。",
+      "warning": "秦代具体职掌、设置与左右序位仍需秦简和封泥材料补证。",
+      "refs": [
+        "hanshu"
+      ],
+      "english": "Counselor-in-chief",
+      "translationNote": "Hucker 导论秦制部分，第9页；已核网页 OCR，用于译名参考。",
+      "rank": "",
+      "affiliation": "中央",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "verified"
+    },
+    {
+      "id": "research-qin-yushi",
+      "period": "qin",
+      "name": "御史大夫",
+      "pinyin": "yu shi da fu",
+      "type": "官职",
+      "summary": "《汉书》百官表将此职溯为秦官，并记其辅佐丞相。",
+      "warning": "传世职官表中的秦制叙述与汉制说明须分辨。",
+      "refs": [
+        "hanshu"
+      ],
+      "english": "Censor-in-chief",
+      "translationNote": "Hucker 导论秦制部分，第9页；已核网页 OCR。",
+      "rank": "",
+      "affiliation": "中央",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "verified"
+    },
+    {
+      "id": "research-qin-junshou",
+      "period": "qin",
+      "name": "郡守",
+      "pinyin": "jun shou",
+      "type": "官职",
+      "summary": "郡级行政长官的研究入口。",
+      "warning": "不将汉代太守的全部职掌、禄秩直接套入秦制。",
+      "refs": [
+        "hanshu",
+        "yeng"
+      ],
+      "english": "junshou",
+      "translationNote": "英译与秦简证据待核。",
+      "rank": "",
+      "affiliation": "地方",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-qin-xianling",
+      "period": "qin",
+      "name": "县令",
+      "pinyin": "xian ling",
+      "type": "官职",
+      "summary": "县级行政长官的研究入口。",
+      "warning": "令、长的适用条件应区分传世记载与出土文书。",
+      "refs": [
+        "hanshu",
+        "yeng"
+      ],
+      "english": "xianling",
+      "translationNote": "英译待核。",
+      "rank": "",
+      "affiliation": "地方",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-han-chengxiang",
+      "period": "han",
+      "name": "丞相",
+      "pinyin": "cheng xiang",
+      "type": "官职",
+      "summary": "百官表记丞相辅佐天子，汉初单设与左右分置曾有变化。",
+      "warning": "“两汉”只是浏览分组；本条主要指西汉，不能概括整个东汉。",
+      "refs": [
+        "hanshu",
+        "zhu"
+      ],
+      "english": "Counselor-in-chief",
+      "translationNote": "Hucker 导论汉制部分；已核译名，仍须补个别辞典条目号。",
+      "rank": "",
+      "affiliation": "中央",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "verified"
+    },
+    {
+      "id": "research-han-yushi",
+      "period": "han",
+      "name": "御史大夫",
+      "pinyin": "yu shi da fu",
+      "type": "官职",
+      "summary": "百官表记其副丞相；御史中丞等属官承担文书与监察职事。",
+      "warning": "御史大夫、大司空的改名及御史中丞职权变化须分阶段。",
+      "refs": [
+        "hanshu"
+      ],
+      "english": "Censor-in-chief",
+      "translationNote": "Hucker 导论汉制部分，第12—13页；网页 OCR 局部核对。",
+      "rank": "",
+      "affiliation": "中央",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "verified"
+    },
+    {
+      "id": "research-han-taiwei",
+      "period": "han",
+      "name": "太尉",
+      "pinyin": "tai wei",
+      "type": "官职",
+      "summary": "百官表记太尉掌武事，并叙其省置及与大司马之变。",
+      "warning": "并非整个汉代持续设置的固定军事首长。",
+      "refs": [
+        "hanshu"
+      ],
+      "english": "Defender-in-chief",
+      "translationNote": "Hucker 导论汉制部分，第12页；译名已核。",
+      "rank": "",
+      "affiliation": "中央",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "verified"
+    },
+    {
+      "id": "research-han-cishi",
+      "period": "han",
+      "name": "刺史",
+      "pinyin": "ci shi",
+      "type": "官职",
+      "summary": "汉代州部监察官；州牧、刺史的名称与实际权力随时期变化。",
+      "warning": "与唐代州刺史不能仅因名称相同而视为同一职位；具体纪年待细化。",
+      "refs": [
+        "hanshu",
+        "yeng"
+      ],
+      "english": "Regional Inspector",
+      "translationNote": "Hucker 导论汉制部分，第13页；译名已核。",
+      "rank": "",
+      "affiliation": "地方监察",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "verified"
+    },
+    {
+      "id": "research-han-taishou",
+      "period": "han",
+      "name": "太守",
+      "pinyin": "tai shou",
+      "type": "官职",
+      "summary": "郡级行政长官；郡守改称太守须绑定纪年。",
+      "warning": "禄秩、郡与王国的差异、属官体系尚待逐条补充。",
+      "refs": [
+        "hanshu",
+        "yeng"
+      ],
+      "english": "taishou",
+      "translationNote": "功能英译待核。",
+      "rank": "",
+      "affiliation": "郡",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-han-xianling",
+      "period": "han",
+      "name": "县令",
+      "pinyin": "xian ling",
+      "type": "官职",
+      "summary": "县级行政长官，与县长的设置范围须分别记录。",
+      "warning": "人口标准、禄秩和属官须依具体时代与材料核实。",
+      "refs": [
+        "hanshu",
+        "yeng"
+      ],
+      "english": "xianling",
+      "translationNote": "英译待核。",
+      "rank": "",
+      "affiliation": "县",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-weijin-shangshuling",
+      "period": "weijin",
+      "name": "尚书令",
+      "pinyin": "shang shu ling",
+      "type": "官职",
+      "summary": "尚书组织长官；需区别名义品位与中枢实际职权。",
+      "warning": "本条为跨政权检索入口，尚须拆分曹魏、西晋及南北朝实例。",
+      "refs": [
+        "jinshu",
+        "yan",
+        "zhu"
+      ],
+      "english": "shang shu ling",
+      "translationNote": "译名待核。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-weijin-zhongshujian",
+      "period": "weijin",
+      "name": "中书监",
+      "pinyin": "zhong shu jian",
+      "type": "官职",
+      "summary": "中书机构长官之一；与中书令的关系须按政权分列。",
+      "warning": "本条为跨政权检索入口，尚须拆分曹魏、西晋及南北朝实例。",
+      "refs": [
+        "jinshu",
+        "yan",
+        "zhu"
+      ],
+      "english": "zhong shu jian",
+      "translationNote": "译名待核。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-weijin-zhongzheng",
+      "period": "weijin",
+      "name": "中正",
+      "pinyin": "zhong zheng",
+      "type": "官职",
+      "summary": "人物品评与选官制度中的职事，不能与九品官品混同。",
+      "warning": "本条为跨政权检索入口，尚须拆分曹魏、西晋及南北朝实例。",
+      "refs": [
+        "jinshu",
+        "yan",
+        "zhu"
+      ],
+      "english": "zhong zheng",
+      "translationNote": "译名待核。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-sui-shangshu",
+      "period": "sui",
+      "name": "尚书省",
+      "pinyin": "shang shu sheng",
+      "type": "机构",
+      "summary": "《隋书》百官志列尚书省，并叙各曹及炀帝时的调整。",
+      "warning": "官署与尚书令、尚书仆射等职位须分开。",
+      "refs": [
+        "suishu"
+      ],
+      "english": "shangshu sheng",
+      "translationNote": "机构英译待核。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-sui-neishi",
+      "period": "sui",
+      "name": "内史省",
+      "pinyin": "nei shi sheng",
+      "type": "机构",
+      "summary": "《隋书》记内史省置令、侍郎等；大业时员额与名称有变化。",
+      "warning": "勿与秦汉地方内史同名混淆。",
+      "refs": [
+        "suishu"
+      ],
+      "english": "neishi sheng",
+      "translationNote": "机构英译待核。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-sui-nayan",
+      "period": "sui",
+      "name": "纳言",
+      "pinyin": "na yan",
+      "type": "官职",
+      "summary": "隋代门下省长官名称的研究入口。",
+      "warning": "大业后期改名等信息须逐年记录。",
+      "refs": [
+        "suishu"
+      ],
+      "english": "nayan",
+      "translationNote": "英译待核。",
+      "rank": "",
+      "affiliation": "门下省",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-tang-zhongshusheng",
+      "period": "tang",
+      "name": "中书省",
+      "pinyin": "zhong shu sheng",
+      "type": "机构",
+      "summary": "中枢制敕相关机构；与门下、尚书等机构的关系须按时期解释。",
+      "warning": "释义为研究草稿，准确员额、品级及存续时段尚待原典逐条核实。",
+      "refs": [
+        "tangshu",
+        "hucker"
+      ],
+      "english": "zhong shu sheng",
+      "translationNote": "另可检索 CBDB 的同名条目及转引英译。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-tang-menxiasheng",
+      "period": "tang",
+      "name": "门下省",
+      "pinyin": "men xia sheng",
+      "type": "机构",
+      "summary": "中枢审议、封驳等职事的制度研究入口。",
+      "warning": "释义为研究草稿，准确员额、品级及存续时段尚待原典逐条核实。",
+      "refs": [
+        "tangshu",
+        "hucker"
+      ],
+      "english": "men xia sheng",
+      "translationNote": "另可检索 CBDB 的同名条目及转引英译。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-tang-shangshusheng",
+      "period": "tang",
+      "name": "尚书省",
+      "pinyin": "shang shu sheng",
+      "type": "机构",
+      "summary": "六部等行政组织的上层机构，需记录具体属司。",
+      "warning": "释义为研究草稿，准确员额、品级及存续时段尚待原典逐条核实。",
+      "refs": [
+        "tangshu",
+        "hucker"
+      ],
+      "english": "shang shu sheng",
+      "translationNote": "另可检索 CBDB 的同名条目及转引英译。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-tang-zhongshuling",
+      "period": "tang",
+      "name": "中书令",
+      "pinyin": "zhong shu ling",
+      "type": "官职",
+      "summary": "中书省长官；实际任职与遥授、兼衔须区别。",
+      "warning": "释义为研究草稿，准确员额、品级及存续时段尚待原典逐条核实。",
+      "refs": [
+        "tangshu",
+        "hucker"
+      ],
+      "english": "zhong shu ling",
+      "translationNote": "另可检索 CBDB 的同名条目及转引英译。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-tang-cishi",
+      "period": "tang",
+      "name": "刺史",
+      "pinyin": "ci shi",
+      "type": "官职",
+      "summary": "州级行政长官；州的等级与官员品秩须分别记录。",
+      "warning": "释义为研究草稿，准确员额、品级及存续时段尚待原典逐条核实。",
+      "refs": [
+        "tangshu",
+        "hucker"
+      ],
+      "english": "ci shi",
+      "translationNote": "另可检索 CBDB 的同名条目及转引英译。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-tang-jiedushi",
+      "period": "tang",
+      "name": "节度使",
+      "pinyin": "jie du shi",
+      "type": "官职",
+      "summary": "地方军政使职；军镇、辖区及兼领职事随时地而异。",
+      "warning": "释义为研究草稿，准确员额、品级及存续时段尚待原典逐条核实。",
+      "refs": [
+        "tangshu",
+        "hucker"
+      ],
+      "english": "jie du shi",
+      "translationNote": "另可检索 CBDB 的同名条目及转引英译。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-five-shumi",
+      "period": "five",
+      "name": "枢密使",
+      "pinyin": "shu mi shi",
+      "type": "官职",
+      "summary": "五代中枢机务官职的研究入口。",
+      "warning": "必须分列后梁、后唐等政权；本条没有将各国官制合并为一制。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "shumishi",
+      "translationNote": "英译待核。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-song-shumiyuan",
+      "period": "song",
+      "name": "枢密院",
+      "pinyin": "shu mi yuan",
+      "type": "机构",
+      "summary": "中枢军事机务机构；与宰执系统的关系应分期。",
+      "warning": "元丰改制前后及南北宋差别待逐条补证。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "shu mi yuan",
+      "translationNote": "英译可与 CBDB 转引条目对照；本释义暂不指定。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-song-canzhizhengshi",
+      "period": "song",
+      "name": "参知政事",
+      "pinyin": "can zhi zheng shi",
+      "type": "官职",
+      "summary": "参与中枢政务的执政官职；位次与职掌需按制度变化记录。",
+      "warning": "元丰改制前后及南北宋差别待逐条补证。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "can zhi zheng shi",
+      "translationNote": "英译可与 CBDB 转引条目对照；本释义暂不指定。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-song-zhizhou",
+      "period": "song",
+      "name": "知州",
+      "pinyin": "zhi zhou",
+      "type": "官职",
+      "summary": "知州事等差遣的常用简称，不能仅凭本官推定地方职掌。",
+      "warning": "元丰改制前后及南北宋差别待逐条补证。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "zhi zhou",
+      "translationNote": "英译可与 CBDB 转引条目对照；本释义暂不指定。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-song-sansishi",
+      "period": "song",
+      "name": "三司使",
+      "pinyin": "san si shi",
+      "type": "官职",
+      "summary": "北宋前期中央财政职事的研究入口。",
+      "warning": "元丰改制前后及南北宋差别待逐条补证。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "san si shi",
+      "translationNote": "英译可与 CBDB 转引条目对照；本释义暂不指定。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-liao-beishumiyuan",
+      "period": "liao",
+      "name": "北枢密院",
+      "pinyin": "bei shu mi yuan",
+      "type": "机构",
+      "summary": "辽代北面官系统的研究入口。",
+      "warning": "本条为研究草稿，未给出未经核实的设置年份、品级或固定隶属。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "bei shu mi yuan",
+      "translationNote": "功能译名待逐条核对。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-liao-nanshumiyuan",
+      "period": "liao",
+      "name": "南枢密院",
+      "pinyin": "nan shu mi yuan",
+      "type": "机构",
+      "summary": "辽代南面官系统的研究入口，不能与北枢密院简单视为同职。",
+      "warning": "本条为研究草稿，未给出未经核实的设置年份、品级或固定隶属。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "nan shu mi yuan",
+      "translationNote": "功能译名待逐条核对。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-jin-bojilie",
+      "period": "jin",
+      "name": "勃极烈",
+      "pinyin": "bo ji lie",
+      "type": "官职",
+      "summary": "金初政治组织中的称号与职事，宜保留女真语音译及各复合官号。",
+      "warning": "本条为研究草稿，未给出未经核实的设置年份、品级或固定隶属。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "bo ji lie",
+      "translationNote": "功能译名待逐条核对。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-jin-shangshusheng",
+      "period": "jin",
+      "name": "尚书省",
+      "pinyin": "shang shu sheng",
+      "type": "机构",
+      "summary": "金代中枢行政组织的研究入口。",
+      "warning": "本条为研究草稿，未给出未经核实的设置年份、品级或固定隶属。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "shang shu sheng",
+      "translationNote": "功能译名待逐条核对。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-yuan-zhongshusheng",
+      "period": "yuan",
+      "name": "中书省",
+      "pinyin": "zhong shu sheng",
+      "type": "机构",
+      "summary": "元代中枢行政机构；与唐代同名机构的组织位置不同。",
+      "warning": "本条为研究草稿，未给出未经核实的设置年份、品级或固定隶属。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "zhong shu sheng",
+      "translationNote": "功能译名待逐条核对。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-yuan-xingzhongshusheng",
+      "period": "yuan",
+      "name": "行中书省",
+      "pinyin": "xing zhong shu sheng",
+      "type": "机构",
+      "summary": "元代行省组织的研究入口，辖区与职掌须按时期记录。",
+      "warning": "本条为研究草稿，未给出未经核实的设置年份、品级或固定隶属。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "xing zhong shu sheng",
+      "translationNote": "功能译名待逐条核对。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-yuan-daluhuachi",
+      "period": "yuan",
+      "name": "达鲁花赤",
+      "pinyin": "da lu hua chi",
+      "type": "官职",
+      "summary": "蒙古语官号的汉字音译；地方与各机构的实例应分别记录。",
+      "warning": "本条为研究草稿，未给出未经核实的设置年份、品级或固定隶属。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "da lu hua chi",
+      "translationNote": "功能译名待逐条核对。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-qing-junjichu",
+      "period": "qing",
+      "name": "军机处",
+      "pinyin": "jun ji chu",
+      "type": "机构",
+      "summary": "清代办理机要政务的机构；与军机大臣等人员职衔分列。",
+      "warning": "本条为研究草稿，未给出未经核实的设置年份、品级或固定隶属。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "jun ji chu",
+      "translationNote": "功能译名待逐条核对。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-qing-zongdu",
+      "period": "qing",
+      "name": "总督",
+      "pinyin": "zong du",
+      "type": "官职",
+      "summary": "区域督抚体系中的职位；辖区、加衔与兼管事务须逐例标注。",
+      "warning": "本条为研究草稿，未给出未经核实的设置年份、品级或固定隶属。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "zong du",
+      "translationNote": "功能译名待逐条核对。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-qing-xunfu",
+      "period": "qing",
+      "name": "巡抚",
+      "pinyin": "xun fu",
+      "type": "官职",
+      "summary": "清代省级治理相关职位；与明代巡抚的差遣性质须作历史比较。",
+      "warning": "本条为研究草稿，未给出未经核实的设置年份、品级或固定隶属。",
+      "refs": [
+        "hucker"
+      ],
+      "english": "xun fu",
+      "translationNote": "功能译名待逐条核对。",
+      "rank": "",
+      "affiliation": "",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "provisional"
+    },
+    {
+      "id": "research-ming-grandsecretary",
+      "period": "ming",
+      "name": "大学士（内阁）",
+      "pinyin": "da xue shi",
+      "type": "官职",
+      "summary": "内阁系统的大学士，与春坊等机构的同名官职应分别记录。",
+      "warning": "不能将所有“大学士”统一译成 Grand Secretary。",
+      "refs": [
+        "mingdict"
+      ],
+      "english": "Grand Secretary",
+      "translationNote": "《明代职官中英辞典》第三版，条目857，书内页86／所链PDF第86页，已核。",
+      "rank": "",
+      "affiliation": "内阁",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "verified"
+    },
+    {
+      "id": "research-ming-academician",
+      "period": "ming",
+      "name": "大学士（春坊）",
+      "pinyin": "da xue shi",
+      "type": "官职",
+      "summary": "春坊系统的大学士：展示相同汉语官名如何因机构语境采用不同英文译法。",
+      "warning": "左、右春坊须进一步分成独立记录。",
+      "refs": [
+        "mingdict"
+      ],
+      "english": "Grand Academician",
+      "translationNote": "《明代职官中英辞典》第三版，条目41、49，书内页25—26，已核。",
+      "rank": "",
+      "affiliation": "左／右春坊",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "verified"
+    },
+    {
+      "id": "research-ming-zuochengxiang",
+      "period": "ming",
+      "name": "左丞相",
+      "pinyin": "zuo cheng xiang",
+      "type": "官职",
+      "summary": "明初中书省左丞相；英译辞典标示洪武元年至十三年的阶段。",
+      "warning": "这不是整个明代持续设置的职位；洪武十三年废相后另论内阁。",
+      "refs": [
+        "mingdict"
+      ],
+      "english": "Grand Councilor of the Left",
+      "translationNote": "《明代职官中英辞典》第三版，条目872，书内页88，已核。",
+      "rank": "",
+      "affiliation": "中书省",
+      "status": "释义草稿",
+      "validFrom": null,
+      "validTo": null,
+      "translationStatus": "verified"
+    }
+  ]
+}

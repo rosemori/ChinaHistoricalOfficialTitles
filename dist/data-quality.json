@@ -1,0 +1,41 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-09",
+  "sourceCommit": "8f8f0b02d1050e721a077953fff90571ce29eeb8",
+  "sourceDate": "2024-08-13",
+  "sourceSha256": "5fffc65e4248dca080016c7afb6641c4d6a0795ed8c493fa00148ef3b54089c7",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "rawCount": 33957,
+  "indexCount": 33955,
+  "noteCount": 47,
+  "translatedCount": 6335,
+  "huckerAttributedCount": 2378,
+  "periodCounts": {
+    "song": 6596,
+    "tang": 4206,
+    "yuan": 5771,
+    "ming": 2844,
+    "qing": 8059,
+    "liao": 3141,
+    "jin": 1663,
+    "early": 1675
+  },
+  "quarantineCount": 1,
+  "unknownSourceCount": 28272,
+  "issues": [
+    {
+      "line": 1,
+      "id": "0",
+      "action": "excluded_placeholder",
+      "reason": "未详占位记录。"
+    },
+    {
+      "line": 30385,
+      "id": "202979",
+      "action": "quarantined",
+      "reason": "栏数异常且官名乱码，不猜测修复。",
+      "raw": "202979\t16\tmou jing san si shi shi\t\"Ðg¬N\tNøSON\"\t\t\t\t\t\t8947\t卷四十八\t\t南面京官\t五京諸使\t\t0"
+    }
+  ]
+}
