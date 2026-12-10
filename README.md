@@ -6,6 +6,8 @@
 
 ## 打开与使用
 
+网页版：[官制图谱](https://rosemori.github.io/ChinaHistoricalOfficialTitles/)。在浏览器中直接检索，无需下载或安装。GitHub Pages 从 `main` 分支发布，后续推送更新后会自动重新部署。
+
 下载仓库 ZIP 并解压后，直接用浏览器打开 `dist/index.html`；所有检索资产均在本地，无需安装依赖或联网。也可打开单文件版本 `Guanzhi_Atlas.html`。单文件版本的检索与 JSON/CSV 导出均可离线运行。
 
 SQLite 数据库以无损压缩文件 `dist/guanzhi.sqlite.gz` 提供，避免大文件传输限制；解压后得到 `guanzhi.sqlite`，数据内容完全相同。macOS 可双击解压，或在项目根目录运行：
@@ -66,7 +68,7 @@ SQLite 表：`offices`、`aliases`、`translations`、`evidence`、`research_not
 - JavaScript 语法检查通过。
 - DOM 桩单元检查覆盖初始渲染、搜索、详情、书签、对照台、导航和空结果；这不替代真实浏览器检查。
 - 当前环境禁止本地服务器监听，浏览器也不允许访问本地文件，因此尚未完成真实浏览器的交互与视觉检查。
-- 当前发布物为离线检索页面与数据；尚未启用在线托管。
+- 网页版通过 GitHub Pages 托管；离线页面与数据也可下载使用。
 
 ## 许可
 
